@@ -1,0 +1,29 @@
+{
+    "schemaVersion": 1,
+    "id": "mymod",
+    "version": "${version}",
+    "name": "My Mod",
+    "description": "A custom Minecraft mod",
+    "authors": ["ModAuthor"],
+    "contact": {},
+    "license": "MIT",
+    "icon": "assets/mymod/icon.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": ["com.example.mymod.MyMod"],
+        "client": ["com.example.mymod.MyModClient"]
+    },
+    "mixins": [
+        "mymod.mixins.json",
+        {
+            "config": "mymod.client.mixins.json",
+            "environment": "client"
+        }
+    ],
+    "depends": {
+        "fabricloader": ">=0.16.0",
+        "minecraft": "~1.21.1",
+        "java": ">=21",
+        "fabric-api": "*"
+    }
+}
